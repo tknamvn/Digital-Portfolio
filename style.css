@@ -1938,3 +1938,159 @@ a:hover {
   display: none;
 }
 
+/* ==========================================================================
+   PRINT MEDIA STYLESHEET (ALL TABS TO SINGLE PDF)
+   ========================================================================== */
+@media print {
+  /* Force exact background colors and graphic rendering */
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    color-adjust: exact !important;
+  }
+
+  /* Reset layout structure for print flow */
+  html, body {
+    background-color: #0b0f19 !important; /* Retain premium dark theme */
+    background-image: none !important;
+    color: #f2f2f2 !important;
+    width: 100% !important;
+    height: auto !important;
+    display: block !important;
+  }
+
+  /* Hide interactive, scrolling and navigational UI elements */
+  .sidebar,
+  .mobile-header,
+  .mobile-bottom-nav,
+  .week-selector-nav,
+  .prompt-tabs-nav,
+  .terminal-btn,
+  .lightbox-overlay,
+  #image-lightbox-viewer,
+  .sidebar-footer {
+    display: none !important;
+  }
+
+  /* Expand the content area to the full page width */
+  .main-wrapper {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    display: block !important;
+  }
+
+  /* Force display of all 3 main dashboard sections */
+  .content-section {
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    page-break-before: always !important;
+    break-before: page !important;
+  }
+
+  /* The first page (Intro Section) should not have a page break before it */
+  #sec-intro {
+    page-break-before: avoid !important;
+    break-before: avoid !important;
+  }
+
+  /* Projects section week panels layout normalization */
+  .project-hub-layout {
+    display: block !important;
+  }
+
+  .week-content-display {
+    width: 100% !important;
+    max-width: 100% !important;
+    display: block !important;
+  }
+
+  /* Force display of all 7 week panels simultaneously */
+  .week-panel {
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    page-break-before: always !important;
+    break-before: page !important;
+    margin-bottom: 3rem !important;
+  }
+
+  /* Avoid page break before first week panel */
+  #panel-week1 {
+    page-break-before: avoid !important;
+    break-before: avoid !important;
+  }
+
+  /* Avoid splitting containers or page overflow issues */
+  h1, h2, h3, h4, h5, h6,
+  .glass-panel,
+  .goal-card,
+  .skill-category-card,
+  .kanban-card,
+  .screenshot-card,
+  .journal-entry,
+  .chart-card,
+  .step-row,
+  .search-string-card,
+  .academic-integrity-cert {
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+  }
+
+  /* Adjust grid columns for print proportions */
+  .grid-2,
+  .goals-section,
+  .skills-grid,
+  .rule-cards-grid,
+  .screenshot-grid {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 1.5rem !important;
+  }
+
+  .kanban-grid {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr 1fr !important;
+    gap: 1rem !important;
+  }
+
+  .creation-display {
+    display: block !important;
+  }
+  
+  .creation-display .blog-viewer {
+    margin-bottom: 2rem !important;
+  }
+
+  /* Normalise tables for printing without overflow */
+  .table-responsive {
+    overflow: visible !important;
+  }
+
+  table.data-table {
+    width: 100% !important;
+    table-layout: auto !important;
+    page-break-inside: avoid !important;
+  }
+
+  table.data-table tr {
+    page-break-inside: avoid !important;
+  }
+
+  /* Hide interactive terminal input fields but retain CLI header/frame */
+  .terminal-body .terminal-line:has(input),
+  .terminal-body .terminal-line:has(button) {
+    display: none !important;
+  }
+
+  .terminal-output {
+    display: block !important;
+    border-top: none !important;
+    padding-top: 0 !important;
+    margin-top: 0.5rem !important;
+  }
+}
+
+
