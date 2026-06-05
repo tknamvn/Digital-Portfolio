@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Digital Portfolio của Trần Khánh Nam - Sinh viên UET. Tổng hợp kết quả học tập môn Nhập môn Công nghệ số và Ứng dụng Trí tuệ Nhân tạo qua 7 tuần học thực tế.">
+  <meta name="keywords" content="Trần Khánh Nam, UET, Công nghệ số, Trí tuệ nhân tạo, Portfolio, ĐHQGHN, AI">
+  <meta name="author" content="Trần Khánh Nam">
+  
+  <!-- Open Graph / Social Media -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Digital Portfolio | Trần Khánh Nam - UET">
+  <meta property="og:description" content="Tổng hợp sản phẩm học tập và nghiên cứu công nghệ số & AI tạo sinh qua 7 tuần thực hành thực tế.">
+  
+  <title>Digital Portfolio | Trần Khánh Nam - MSSV 25021908</title>
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       SIDEBAR NAVIGATION (DESKTOP)
+       ========================================================================== -->
+  <aside class="sidebar" id="sidebar-nav">
+    <div class="logo-container">
+      <div class="logo-badge">KN</div>
+      <div class="logo-text-title">Trần Khánh Nam</div>
+      <div class="logo-text-sub">Digital Portfolio</div>
+    </div>
+    
+    <nav class="nav-links">
+      <li class="nav-item">
+        <button class="nav-link-btn active" id="nav-btn-intro" onclick="switchMainTab('intro')">
+          <i class="fa-solid fa-user"></i> Giới thiệu bản thân
+        </button>
+      </li>
+      <li class="nav-item">
+        <button class="nav-link-btn" id="nav-btn-projects" onclick="switchMainTab('projects')">
+          <i class="fa-solid fa-folder-open"></i> Nhật ký bài tập
+        </button>
+      </li>
+      <li class="nav-item">
+        <button class="nav-link-btn" id="nav-btn-reflection" onclick="switchMainTab('reflection')">
+          <i class="fa-solid fa-chart-line"></i> Tổng kết & Đánh giá
+        </button>
+      </li>
+    </nav>
+    
+    <div class="sidebar-footer">
+      <p>&copy; 2026 Trần Khánh Nam</p>
+      <p>MSSV: 25021908 | UET</p>
+    </div>
+  </aside>
+
+  <!-- ==========================================================================
+       MOBILE HEADER & BOTTOM NAVIGATION
+       ========================================================================== -->
+  <header class="mobile-header" id="mobile-top-header">
+    <div class="mobile-logo">
+      <div class="mobile-logo-badge">KN</div>
+      <span class="mobile-logo-title">Trần Khánh Nam</span>
+    </div>
+    <span class="badge badge-primary">CNS & AI</span>
+  </header>
+
+  <nav class="mobile-bottom-nav" id="mobile-bottom-nav">
+    <button class="mobile-nav-btn active" id="m-nav-btn-intro" onclick="switchMainTab('intro')">
+      <i class="fa-solid fa-user"></i>
+      <span>Giới thiệu</span>
+    </button>
+    <button class="mobile-nav-btn" id="m-nav-btn-projects" onclick="switchMainTab('projects')">
+      <i class="fa-solid fa-folder-open"></i>
+      <span>Bài tập</span>
+    </button>
+    <button class="mobile-nav-btn" id="m-nav-btn-reflection" onclick="switchMainTab('reflection')">
+      <i class="fa-solid fa-chart-line"></i>
+      <span>Tổng kết</span>
+    </button>
+  </nav>
+
+  <!-- ==========================================================================
+       MAIN CONTENT WRAPPER
+       ========================================================================== -->
+  <main class="main-wrapper" id="main-content-area">
+    
+    <!-- SECTION 1: INTRODUCTION -->
+    <section class="content-section active" id="sec-intro">
+      <div class="hero-container">
+        <div class="hero-intro">
+          <span class="badge badge-primary"><i class="fa-solid fa-graduation-cap"></i> Sinh viên Đại học</span>
+          <h1 id="main-title">
+            <span>Chào mừng bạn đến với</span>
+            Digital Portfolio của <br><span class="typing-text" id="typewriter">Trần Khánh Nam</span>
+          </h1>
+          <p class="hero-description">
+            Đây là không gian số lưu trữ và hệ thống hóa toàn bộ các sản phẩm thực hành, kỹ năng tìm kiếm học thuật, tư duy gợi ý (Prompt Engineering), khả năng sáng tạo nội dung số bằng AI và tinh thần làm việc nhóm trực tuyến mà tôi đã đạt được trong học phần <strong>Nhập môn Công nghệ số và Ứng dụng Trí tuệ Nhân tạo</strong>.
+          </p>
+          
+          <div class="tool-badge-row">
+            <span class="badge badge-secondary"><i class="fa-solid fa-bolt"></i> Speed</span>
+            <span class="badge badge-secondary"><i class="fa-solid fa-shield-halved"></i> Integrity</span>
+            <span class="badge badge-secondary"><i class="fa-solid fa-seedling"></i> Sống Xanh</span>
+          </div>
+        </div>
+        
+        <!-- Animated Student Card -->
+        <div class="student-card" id="student-id-card">
+          <div class="student-card-header">
+            <span class="school-logo">UET</span>
+            <div class="card-chip"></div>
+          </div>
+          <div class="student-card-body">
+            <div class="avatar-placeholder">
+              <img src="assets/images/avatar.jpg" alt="Trần Khánh Nam">
+            </div>
+            <div class="student-details">
+              <span class="student-name">Trần Khánh Nam</span>
+              <span class="student-id">25021908</span>
+              <span class="student-major"><i class="fa-solid fa-microchip"></i> Khoa học Máy tính</span>
+              <span class="student-class"><i class="fa-solid fa-users"></i> Khóa K70 - UET</span>
+            </div>
+          </div>
+          <div class="student-card-footer">
+            <span>Student Verification Card</span>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Portfolio & Learning Goals -->
+      <div class="glass-panel">
+        <h2 id="heading-goals"><i class="fa-solid fa-bullseye"></i> Mục tiêu của Portfolio</h2>
+        <div class="grid-2" id="portfolio-goals-list">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+      
+      <div class="goals-section">
+        <div class="goal-card">
+          <h3><i class="fa-solid fa-book-bookmark"></i> Mục tiêu Học tập</h3>
+          <p id="learning-goal-text">Đang tải...</p>
+        </div>
+        <div class="goal-card">
+          <h3><i class="fa-solid fa-briefcase"></i> Định hướng Phát triển</h3>
+          <p id="career-goal-text">Đang tải...</p>
+        </div>
+      </div>
+      
+      <!-- CS Skills Catalog -->
+      <div class="glass-panel skills-container">
+        <h2 id="heading-skills"><i class="fa-solid fa-laptop-code"></i> Kỹ năng Công nghệ số & CS Stack</h2>
+        <div class="skills-grid" id="cs-skills-list">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+      
+      <!-- Contact Section & CLI Terminal -->
+      <div class="glass-panel" style="margin-bottom:0;">
+        <h2 id="heading-contact"><i class="fa-solid fa-paper-plane"></i> Kết nối & Liên hệ nhanh</h2>
+        <p style="margin-bottom: 1.5rem;">Tôi luôn sẵn sàng hợp tác trong các dự án công nghệ, nghiên cứu AI hoặc trao đổi cơ hội thực tập. Hãy kết nối qua các kênh hoặc sử dụng Console giả lập bên dưới.</p>
+        <div class="contact-layout">
+          <div class="contact-info-cards" id="contact-info-panel">
+            <!-- Populated by JS -->
+          </div>
+          
+          <div class="contact-terminal">
+            <div class="terminal-header">
+              <div class="terminal-dots">
+                <div class="terminal-dot td-red"></div>
+                <div class="terminal-dot td-yellow"></div>
+                <div class="terminal-dot td-green"></div>
+              </div>
+              <span class="terminal-title">nam@uet:~/contact</span>
+              <span></span>
+            </div>
+            <div class="terminal-body blue-theme">
+              <div class="terminal-line">
+                <span class="terminal-prompt">nam@uet:~$</span>
+                <span>./send_message.sh</span>
+              </div>
+              <div class="terminal-line">
+                <span class="terminal-prompt">&gt; Email:</span>
+                <div class="terminal-input-line">
+                  <input type="email" id="sender-email" class="terminal-field" placeholder="you@example.com" required>
+                </div>
+              </div>
+              <div class="terminal-line">
+                <span class="terminal-prompt">&gt; Message:</span>
+                <div class="terminal-input-line">
+                  <input type="text" id="sender-message" class="terminal-field" placeholder="Nhập lời nhắn của bạn..." required>
+                </div>
+              </div>
+              <div class="terminal-line" style="margin-top:0.5rem; justify-content:flex-end;">
+                <button class="terminal-btn" id="terminal-send-btn" onclick="sendTerminalMail()">Execute Send</button>
+              </div>
+              <div class="terminal-output" id="terminal-output-console"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- SECTION 2: PROJECTS HUB -->
+    <section class="content-section" id="sec-projects">
+      <div class="section-title">
+        <span class="badge badge-secondary"><i class="fa-solid fa-list-check"></i> Project Showcase</span>
+        <h2 class="title-glow" id="heading-hub"><i class="fa-solid fa-folder-tree"></i> Nhật ký Bài tập & Dự án</h2>
+      </div>
+      
+      <div class="project-hub-layout">
+        <!-- Vertical Week Nav Selection -->
+        <aside class="week-selector-nav" id="week-tabs-nav">
+          <!-- Populated by JS -->
+        </aside>
+        
+        <!-- Detailed Panel Content for Selected Week -->
+        <div class="week-content-display" id="week-panels-container">
+          
+          <!-- WEEK 1 PANEL -->
+          <div class="week-panel active" id="panel-week1">
+            <div class="week-header">
+              <span class="badge badge-primary">Chương 1</span>
+              <h3>Thao tác tập tin & Thiết lập cấu trúc thư mục</h3>
+              <p class="week-summary" id="w1-summary"></p>
+            </div>
+            
+            <div class="glass-panel">
+              <h4 class="week-block-title"><i class="fa-solid fa-circle-nodes"></i> Các bước triển khai thực tế (13 Minh chứng)</h4>
+              <p>Click vào từng bước dưới đây để xem ảnh chụp màn hình kiểm thử quá trình quản lý dữ liệu trên máy tính và đồng bộ hóa đám mây.</p>
+              <div class="stepper-container" id="w1-stepper">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+          </div>
+          
+          <!-- WEEK 2 PANEL -->
+          <div class="week-panel" id="panel-week2">
+            <div class="week-header">
+              <span class="badge badge-primary">Chương 2</span>
+              <h3>Tìm kiếm học thuật & Đánh giá nguồn tin tức</h3>
+              <p class="week-summary" id="w2-summary"></p>
+            </div>
+            
+            <div class="glass-panel">
+              <h4 class="week-block-title"><i class="fa-solid fa-magnifying-glass"></i> Cú pháp tìm kiếm nâng cao (Boolean operators)</h4>
+              <div class="search-strings-list" id="w2-search-queries">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+            
+            <div class="glass-panel">
+              <h4 class="week-block-title"><i class="fa-solid fa-table"></i> Bảng đánh giá 10 nguồn tài liệu khoa học chọn lọc</h4>
+              <div class="table-responsive">
+                <table class="data-table" id="w2-sources-table">
+                  <thead>
+                    <tr>
+                      <th>STT</th>
+                      <th>Loại</th>
+                      <th>Tên tài liệu & Tác giả</th>
+                      <th>Cơ quan xuất bản</th>
+                      <th>Phương pháp</th>
+                      <th>Trích dẫn / Thời sự</th>
+                      <th>Độ tin cậy</th>
+                    </tr>
+                  </thead>
+                  <tbody id="w2-sources-tbody">
+                    <!-- Populated by JS -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+          
+          <!-- WEEK 3 PANEL -->
+          <div class="week-panel" id="panel-week3">
+            <div class="week-header">
+              <span class="badge badge-primary">Chương 3</span>
+              <h3>Kỹ nghệ viết Prompt hiệu quả cho Học tập</h3>
+              <p class="week-summary" id="w3-summary"></p>
+            </div>
+            
+            <div class="glass-panel">
+              <h4 class="week-block-title"><i class="fa-solid fa-laptop-code"></i> Thử nghiệm so sánh Prompt trong các tác vụ học tập</h4>
+              
+              <!-- Tabbed Submenu for Week 3 Tasks -->
+              <div class="prompt-tabs-nav" id="w3-prompt-tabs">
+                <!-- Populated by JS -->
+              </div>
+              
+              <div class="prompt-box" id="w3-prompt-content-box">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+            
+            <div class="glass-panel">
+              <h4 class="week-block-title"><i class="fa-solid fa-wand-magic-sparkles"></i> 5 Nguyên tắc vàng viết Prompt hiệu quả</h4>
+              <div class="rule-cards-grid" id="w3-rules-grid">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+          </div>
+          
+          <!-- WEEK 4 PANEL -->
+          <div class="week-panel" id="panel-week4">
+            <div class="week-header">
+              <span class="badge badge-primary">Chương 4</span>
+              <h3>Hợp tác trực tuyến & Quản lý dự án nhóm</h3>
+              <p class="week-summary" id="w4-summary"></p>
+            </div>
+            
+            <div class="glass-panel">
+              <h4 class="week-block-title"><i class="fa-solid fa-bars-progress"></i> Mô phỏng bảng quản lý dự án (Trello Board)</h4>
+              <div class="kanban-grid">
+                <div class="kanban-col">
+                  <div class="kanban-col-header"><span>Cần làm (To Do)</span> <span class="badge badge-secondary">2</span></div>
+                  <div class="kanban-card">
+                    <div class="kanban-card-title">Xây dựng ý tưởng kế hoạch truyền thông Green Life</div>
+                    <div class="kanban-card-meta">
+                      <span class="card-tags"><span class="card-tag tag-blue">Concept</span></span>
+                      <div class="card-members"><span class="card-avatar-bubble">B</span><span class="card-avatar-bubble member-alt">N</span></div>
+                    </div>
+                  </div>
+                  <div class="kanban-card">
+                    <div class="kanban-card-title">Lập bảng dự trù kinh phí chi tiết dự án</div>
+                    <div class="kanban-card-meta">
+                      <span class="card-tags"><span class="card-tag tag-red">Finance</span></span>
+                      <div class="card-members"><span class="card-avatar-bubble">B</span></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="kanban-col">
+                  <div class="kanban-col-header"><span>Đang làm (Doing)</span> <span class="badge badge-secondary">1</span></div>
+                  <div class="kanban-card">
+                    <div class="kanban-card-title">Thiết kế Infographic và dựng video clip ngắn</div>
+                    <div class="kanban-card-meta">
+                      <span class="card-tags"><span class="card-tag tag-blue">Design</span></span>
+                      <div class="card-members"><span class="card-avatar-bubble member-alt">N</span><span class="card-avatar-bubble">M</span></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="kanban-col">
+                  <div class="kanban-col-header"><span>Đã xong (Done)</span> <span class="badge badge-secondary">1</span></div>
+                  <div class="kanban-card" style="border-left: 3px solid var(--primary);">
+                    <div class="kanban-card-title" style="color: var(--primary);">Tạo nội dung bài đăng Social Media (Nam Tran)</div>
+                    <div class="kanban-card-meta">
+                      <span class="card-tags"><span class="card-tag tag-green">Content</span></span>
+                      <div class="card-members"><span class="card-avatar-bubble member-alt">N</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="glass-panel">
+              <h4 class="week-block-title"><i class="fa-solid fa-camera"></i> Hình ảnh minh chứng hợp tác số (4 Minh chứng)</h4>
+              <div class="screenshot-grid" id="w4-screenshot-container">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+            
+            <div class="glass-panel">
+              <h4 class="week-block-title"><i class="fa-solid fa-triangle-exclamation"></i> Thách thức khi làm việc trực tuyến và giải pháp</h4>
+              <div id="w4-challenges-list">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+          </div>
+          
+          <!-- WEEK 5 PANEL -->
+          <div class="week-panel" id="panel-week5">
+            <div class="week-header">
+              <span class="badge badge-primary">Chương 5</span>
+              <h3>Sáng tạo nội dung số bằng Generative AI</h3>
+              <p class="week-summary" id="w5-summary"></p>
+            </div>
+            
+            <div class="creation-display">
+              <div class="blog-viewer">
+                <h4 style="margin-bottom:1rem; color:var(--primary); font-size:1.1rem;" id="w5-blog-title"></h4>
+                <div class="blog-body-text" id="w5-blog-content"></div>
+              </div>
+              <div style="display:flex; flex-direction:column; gap:1rem;">
+                <div class="screenshot-card" id="w5-img-card-1">
+                  <!-- Midjourney -->
+                </div>
+                <div class="screenshot-card" id="w5-img-card-2">
+                  <!-- Canva -->
+                </div>
+              </div>
+            </div>
+            
+            <div class="glass-panel">
+              <h4 class="week-block-title"><i class="fa-solid fa-chart-simple"></i> So sánh hiệu quả thực tế của 3 công cụ AI</h4>
+              <div class="table-responsive">
+                <table class="data-table" id="w5-ai-table">
+                  <thead>
+                    <tr>
+                      <th>Công cụ AI</th>
+                      <th>Tốc độ xử lý</th>
+                      <th>Độ chính xác</th>
+                      <th>Khả năng sáng tạo / Ưu nhược điểm</th>
+                    </tr>
+                  </thead>
+                  <tbody id="w5-ai-tbody">
+                    <!-- Populated by JS -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+          
+          <!-- WEEK 6 PANEL -->
+          <div class="week-panel" id="panel-week6">
+            <div class="week-header">
+              <span class="badge badge-primary">Chương 6</span>
+              <h3>An toàn và Liêm chính học thuật trong Kỷ nguyên số</h3>
+              <p class="week-summary" id="w6-summary"></p>
+            </div>
+            
+            <!-- Academic Integrity Certificate -->
+            <div class="academic-integrity-cert">
+              <div class="cert-stamp"><i class="fa-solid fa-circle-check"></i></div>
+              <p class="cert-subtitle">Trần Khánh Nam | Khóa K70 UET | MSSV: 25021908</p>
+              
+              <div class="cert-list" id="w6-cert-list">
+                <!-- Populated by JS -->
+              </div>
+              
+              <div class="cert-sign-area">
+                <div class="sign-box">
+                  <div class="sign-title">Đơn vị quản lý học vụ</div>
+                  <div class="signature-name" style="font-family:serif; font-style:italic;">UET OAA</div>
+                  <div class="sign-title">Quy chế học thuật</div>
+                </div>
+                <div class="sign-box">
+                  <div class="sign-title">Sinh viên cam kết</div>
+                  <div class="signature-name">Nam Tran</div>
+                  <div class="sign-title">Trần Khánh Nam</div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="grid-2">
+              <div class="glass-panel">
+                <h4 class="week-block-title"><i class="fa-solid fa-graduation-cap"></i> Quy định về AI của UET</h4>
+                <ul id="w6-policy-list" style="padding-left:1.2rem; display:flex; flex-direction:column; gap:0.5rem; font-size:0.85rem; color:var(--text-muted);">
+                  <!-- Populated by JS -->
+                </ul>
+              </div>
+              <div class="glass-panel" id="w6-infographic-card">
+                <!-- Responsible AI Infographic -->
+              </div>
+            </div>
+            
+            <div class="glass-panel" style="margin-top:2rem;">
+              <h4 class="week-block-title"><i class="fa-solid fa-align-left"></i> Phác thảo bài luận E-waste học thuật</h4>
+              <p style="font-size:0.9rem; font-weight:600; color:var(--secondary);" id="w6-essay-title"></p>
+              <ul id="w6-essay-outline" style="padding-left:1.2rem; display:flex; flex-direction:column; gap:0.4rem; font-size:0.85rem; color:var(--text-muted); margin-bottom:1rem;">
+                <!-- Populated by JS -->
+              </ul>
+              <div style="background:rgba(0,0,0,0.15); border-left:3px solid var(--primary); padding:1rem; border-radius:0 var(--radius-sm) var(--radius-sm) 0; font-size:0.8rem; font-style:italic;" id="w6-essay-disclosure"></div>
+            </div>
+          </div>
+          
+          <!-- WEEK 7 PANEL -->
+          <div class="week-panel" id="panel-week7">
+            <div class="week-header">
+              <span class="badge badge-primary">Chương 7</span>
+              <h3>Tổng thuật tài liệu khoa học bằng Công cụ AI chuyên ngành</h3>
+              <p class="week-summary" id="w7-summary"></p>
+            </div>
+            
+            <div class="glass-panel">
+              <h4 class="week-block-title"><i class="fa-solid fa-flask"></i> Nghiên cứu: Vật liệu Graphene nâng cao hiệu suất pin Li-ion</h4>
+              <div style="background:rgba(142, 250, 150, 0.03); border:1px solid var(--border-light); padding:1.25rem; border-radius:var(--radius-md); font-size:0.9rem; line-height:1.5; color:var(--text-muted); margin-bottom:1.5rem;">
+                <strong style="color:var(--secondary); display:block; margin-bottom:0.5rem;"><i class="fa-solid fa-circle-question"></i> Câu hỏi nghiên cứu:</strong>
+                Việc tích hợp cấu trúc nano Graphene vào vật liệu điện cực (Anode hoặc Cathode) ảnh hưởng như thế nào đến dung lượng pin, tốc độ sạc và độ bền chu kỳ của pin Lithium-ion so với vật liệu truyền thống?
+              </div>
+              
+              <div class="table-responsive">
+                <table class="data-table" id="w7-papers-table">
+                  <thead>
+                    <tr>
+                      <th>Nghiên cứu & Năm</th>
+                      <th>Phương pháp / Vật liệu</th>
+                      <th>Điều kiện thử nghiệm</th>
+                      <th>Kết quả chính đạt được</th>
+                    </tr>
+                  </thead>
+                  <tbody id="w7-papers-tbody">
+                    <!-- Populated by JS -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            
+            <div class="glass-panel">
+              <h4 class="week-block-title"><i class="fa-solid fa-lightbulb"></i> Nhận định tổng quát & Bài học kinh nghiệm</h4>
+              <ul id="w7-insights-list" style="padding-left:1.2rem; display:flex; flex-direction:column; gap:0.5rem; font-size:0.85rem; color:var(--text-muted);">
+                <!-- Populated by JS -->
+              </ul>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+    
+    <!-- SECTION 3: CONCLUSION & EVALUATION -->
+    <section class="content-section" id="sec-reflection">
+      <div class="section-title">
+        <span class="badge badge-secondary"><i class="fa-solid fa-star"></i> Final Assessment</span>
+        <h2 class="title-glow" id="heading-reflection"><i class="fa-solid fa-award"></i> Tổng kết quá trình & Tự đánh giá</h2>
+      </div>
+      
+      <div class="reflection-layout">
+        <!-- Textual Reflections -->
+        <div class="journal-container">
+          <div class="journal-entry">
+            <h3><i class="fa-solid fa-brain"></i> Kiến thức & Kỹ năng số đạt được</h3>
+            <p>Trải qua 7 tuần học tập chuyên sâu, tôi đã hệ thống hóa được cách tư duy trong kỷ nguyên công nghệ. Từ việc tổ chức tệp tin khoa học đến việc tối ưu hóa cách giao tiếp với các mô hình ngôn ngữ lớn (AI) bằng các câu lệnh (Prompt) có cấu trúc. Tôi cũng được trực tiếp thực hành cách quản lý luồng dự án nhóm trực tuyến theo quy chuẩn và nhận thức sâu sắc về tính liêm chính học thuật khi tích hợp AI.</p>
+          </div>
+          <div class="journal-entry">
+            <h3><i class="fa-solid fa-heart-circle-check"></i> Trải nghiệm tâm đắc nhất</h3>
+            <p>Điều làm tôi hứng thú nhất là sự cộng tác giữa con người và Trí tuệ nhân tạo. AI đóng vai trò như một trợ lý cần cù, đắc lực giúp giải quyết các khâu thô (như dựng template, viết nháp, tra cứu từ khóa chuyên ngành). Tuy nhiên, tôi nhận ra giá trị cốt lõi vẫn là trí óc con người trong việc thẩm định dữ liệu (Fact-checking), biên tập thẩm mỹ và đưa cảm xúc trải nghiệm thực tế vào tác phẩm số.</p>
+          </div>
+          <div class="journal-entry">
+            <h3><i class="fa-solid fa-triangle-exclamation"></i> Thách thức & Cách khắc phục</h3>
+            <p>Thách thức lớn nhất ban đầu là lỗi ảo tưởng (hallucination) của AI, đưa ra các số liệu rất logic nhưng sai nguồn gốc. Cách tôi khắc phục là luôn giữ nguyên tắc hoài nghi khoa học, sử dụng AI chỉ để tìm hướng nghiên cứu hoặc từ khóa học thuật gốc, sau đó chủ động truy xuất số liệu chính xác từ các cơ quan chính phủ (như Bộ TN&MT) và các bài báo khoa học đã qua phản biện trên Scopus để trích dẫn chuẩn xác.</p>
+          </div>
+        </div>
+        
+        <!-- SVG Skills Radar Chart and Stats -->
+        <div style="display:flex; flex-direction:column; gap:1.5rem;">
+          <div class="glass-panel chart-card">
+            <h3 style="font-size:1.1rem; color:var(--primary); margin-bottom:1rem;"><i class="fa-solid fa-chart-radar"></i> Biểu đồ đánh giá kỹ năng số</h3>
+            <div class="chart-svg-container">
+              <!-- Inline SVG for Skills Radar Chart -->
+              <svg class="radar-chart" viewBox="0 0 200 200">
+                <!-- Background webs -->
+                <polygon points="100,20 178,76 148,168 52,168 22,76" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1"></polygon>
+                <polygon points="100,40 162,85 138,150 62,150 38,85" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1"></polygon>
+                <polygon points="100,60 147,94 129,132 71,132 53,94" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1"></polygon>
+                <polygon points="100,80 131,102 119,114 81,114 69,102" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1"></polygon>
+                
+                <!-- Axis lines -->
+                <line x1="100" y1="100" x2="100" y2="20" stroke="rgba(255,255,255,0.15)"></line>
+                <line x1="100" y1="100" x2="178" y2="76" stroke="rgba(255,255,255,0.15)"></line>
+                <line x1="100" y1="100" x2="148" y2="168" stroke="rgba(255,255,255,0.15)"></line>
+                <line x1="100" y1="100" x2="52" y2="168" stroke="rgba(255,255,255,0.15)"></line>
+                <line x1="100" y1="100" x2="22" y2="76" stroke="rgba(255,255,255,0.15)"></line>
+                
+                <!-- Skill Polygon (Value mapping)
+                     Skills order:
+                     1. File management (100, 30) - Level 9/10
+                     2. Search Skill (170, 78) - Level 9/10
+                     3. Prompting (138, 154) - Level 8/10
+                     4. Collaboration (61, 154) - Level 8.5/10
+                     5. Academic Integrity (38, 81) - Level 9.5/10
+                -->
+                <polygon points="100,28 170,78 138,154 61,154 26,77" 
+                         fill="rgba(34, 197, 94, 0.2)" 
+                         stroke="var(--primary)" 
+                         stroke-width="2"
+                         style="filter: drop-shadow(0 0 6px rgba(34,197,94,0.5));"></polygon>
+                         
+                <!-- Labels -->
+                <text x="100" y="14" fill="var(--text-main)" font-size="8" text-anchor="middle" font-weight="700">Quản lý File</text>
+                <text x="184" y="76" fill="var(--text-main)" font-size="8" text-anchor="start" font-weight="700">Tìm kiếm</text>
+                <text x="154" y="178" fill="var(--text-main)" font-size="8" text-anchor="start" font-weight="700">Prompt AI</text>
+                <text x="46" y="178" fill="var(--text-main)" font-size="8" text-anchor="end" font-weight="700">Hợp tác số</text>
+                <text x="16" y="76" fill="var(--text-main)" font-size="8" text-anchor="end" font-weight="700">Liêm chính AI</text>
+              </svg>
+            </div>
+            
+            <div class="chart-legend">
+              <div class="legend-item"><span class="legend-color-dot"></span>Quản lý File (9.0/10)</div>
+              <div class="legend-item"><span class="legend-color-dot"></span>Tìm kiếm (9.0/10)</div>
+              <div class="legend-item"><span class="legend-color-dot"></span>Prompt AI (8.0/10)</div>
+              <div class="legend-item"><span class="legend-color-dot"></span>Hợp tác số (8.5/10)</div>
+              <div class="legend-item"><span class="legend-color-dot" style="background:var(--primary);"></span>Liêm chính (9.5/10)</div>
+            </div>
+          </div>
+          
+          <div class="glass-panel" style="margin-bottom:0;">
+            <h3 style="font-size:1.1rem; color:var(--secondary); margin-bottom:1rem;"><i class="fa-solid fa-file-pdf"></i> Tài nguyên lưu trữ báo cáo</h3>
+            <p style="font-size:0.8rem; color:var(--text-muted); margin-bottom:1.25rem;">Bạn có thể tải các bản báo cáo gốc chi tiết 7 tuần dưới định dạng văn bản để đối chiếu lưu trữ.</p>
+            <div style="display:flex; flex-direction:column; gap:0.5rem;">
+              <a href="Báo cáo bài tập Bài 1.docx" class="badge badge-primary" style="display:flex; justify-content:space-between; padding:0.6rem 1rem; text-decoration:none;"><span style="color:var(--text-main);"><i class="fa-regular fa-file-word"></i> Báo cáo Bài tập 1.docx</span> <i class="fa-solid fa-download"></i></a>
+              <a href="Báo cáo bài tập Bài 2.docx" class="badge badge-primary" style="display:flex; justify-content:space-between; padding:0.6rem 1rem; text-decoration:none;"><span style="color:var(--text-main);"><i class="fa-regular fa-file-word"></i> Báo cáo Bài tập 2.docx</span> <i class="fa-solid fa-download"></i></a>
+              <a href="Báo cáo bài tập Bài 3.docx" class="badge badge-primary" style="display:flex; justify-content:space-between; padding:0.6rem 1rem; text-decoration:none;"><span style="color:var(--text-main);"><i class="fa-regular fa-file-word"></i> Báo cáo Bài tập 3.docx</span> <i class="fa-solid fa-download"></i></a>
+              <a href="Báo cáo bài tập Bài 4.docx" class="badge badge-primary" style="display:flex; justify-content:space-between; padding:0.6rem 1rem; text-decoration:none;"><span style="color:var(--text-main);"><i class="fa-regular fa-file-word"></i> Báo cáo Bài tập 4.docx</span> <i class="fa-solid fa-download"></i></a>
+              <a href="Báo cáo bài tập Bai 5.docx" class="badge badge-primary" style="display:flex; justify-content:space-between; padding:0.6rem 1rem; text-decoration:none;"><span style="color:var(--text-main);"><i class="fa-regular fa-file-word"></i> Báo cáo Bài tập 5.docx</span> <i class="fa-solid fa-download"></i></a>
+              <a href="Báo cáo bài tập Bài 6.docx" class="badge badge-primary" style="display:flex; justify-content:space-between; padding:0.6rem 1rem; text-decoration:none;"><span style="color:var(--text-main);"><i class="fa-regular fa-file-word"></i> Báo cáo Bài tập 6.docx</span> <i class="fa-solid fa-download"></i></a>
+              <a href="Báo cáo bài tập Bài 7.docx" class="badge badge-primary" style="display:flex; justify-content:space-between; padding:0.6rem 1rem; text-decoration:none;"><span style="color:var(--text-main);"><i class="fa-regular fa-file-word"></i> Báo cáo Bài tập 7.docx</span> <i class="fa-solid fa-download"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+  </main>
+
+  <!-- ==========================================================================
+       LIGHTBOX / SCREENSHOT OVERLAY VIEWER
+       ========================================================================== -->
+  <div class="lightbox-overlay" id="image-lightbox-viewer" onclick="closeLightbox()">
+    <div class="lightbox-content-container" onclick="event.stopPropagation()">
+      <button class="lightbox-close-btn" onclick="closeLightbox()"><i class="fa-solid fa-xmark"></i></button>
+      <img src="" alt="Zoomed screenshot" class="lightbox-image" id="lightbox-zoomed-img">
+      <p class="lightbox-caption" id="lightbox-img-caption"></p>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
